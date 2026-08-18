@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Cache Manager",
+  "version": "1.0",
+  "description": "Хранит данные отдельно для каждой вкладки (по индексу).",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
